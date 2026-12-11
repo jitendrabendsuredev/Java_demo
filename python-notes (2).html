@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Python Notes – Complete Python Notes for Beginners</title>
+<meta name="claude:search" content="Complete Python notes for students: 24 topics with key points, five or more run examples and quiz MCQs for each, plus common mistakes, 10 business assignments with solutions, a billing mini project and a cheat sheet. Same style as the Machine Learning notes page.">
+<style>
+:root{--bg:#f8fafc;--card:#fff;--tx:#0f172a;--mut:#475569;--ac:#2563eb;--ok:#059669;--okbg:#ecfdf5;--bad:#dc2626;--badbg:#fef2f2;--tip:#fffbeb;--tipb:#d97706;--bd:#cbd5e1;--code:#0f172a;--ct:#e2e8f0;--ot:#4ade80;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1220;--card:#131c2e;--tx:#f1f5f9;--mut:#94a3b8;--ac:#60a5fa;--ok:#34d399;--okbg:#0b2a22;--bad:#f87171;--badbg:#2e1519;--tip:#2a2210;--tipb:#fbbf24;--bd:#27344d;--code:#050a14}}
+:root[data-theme="dark"]{--bg:#0b1220;--card:#131c2e;--tx:#f1f5f9;--mut:#94a3b8;--ac:#60a5fa;--ok:#34d399;--okbg:#0b2a22;--bad:#f87171;--badbg:#2e1519;--tip:#2a2210;--tipb:#fbbf24;--bd:#27344d;--code:#050a14}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;font-size:clamp(16px,1.5vw,20px);line-height:1.65}
+header{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:2px solid var(--bd);padding:.6em 4vw;padding-top:calc(.6em + env(safe-area-inset-top,0px))}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+header h1{font-size:1.05em;margin:0;color:var(--ac);flex:1}
+nav{display:flex;gap:6px;flex-wrap:wrap;margin-top:.4em}
+nav a{font-size:.8em;color:var(--ac);border:2px solid var(--bd);border-radius:999px;padding:0 .7em;text-decoration:none}
+button{font:inherit;font-size:.8em;padding:.1em .8em;border-radius:10px;border:2px solid var(--ac);background:transparent;color:var(--ac);cursor:pointer}
+main{max-width:900px;margin:0 auto;padding:1em 4vw 6em}
+section{margin-bottom:2.5em}
+h2{color:var(--ac);border-bottom:3px solid var(--bd);padding-bottom:.2em;scroll-margin-top:7em}
+h3{margin:1.4em 0 .3em;color:var(--tx)}
+p{margin:.4em 0}
+code{font-family:ui-monospace,Menlo,Consolas,monospace;background:var(--card);border:1px solid var(--bd);border-radius:5px;padding:0 .3em;font-size:.92em}
+pre{margin:.4em 0;border-radius:10px;padding:.6em .9em;overflow-x:auto;font:600 .92em/1.5 ui-monospace,Menlo,Consolas,monospace}
+pre.c{background:var(--code);color:var(--ct);margin-bottom:0;border-bottom-left-radius:0;border-bottom-right-radius:0}
+.ol{background:var(--code);color:var(--mut);font-size:.72em;padding:.1em .9em;border-top:1px dashed var(--bd)}
+pre.o{background:var(--code);color:var(--ot);margin-top:0;border-top-left-radius:0;border-top-right-radius:0;padding-top:.2em}
+pre.c:last-child{border-radius:10px}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;margin:.5em 0}
+th,td{border:2px solid var(--bd);padding:.3em .6em;text-align:left;vertical-align:top}th{background:var(--card);color:var(--ac)}
+.ad{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:.6em 0}
+@media (max-width:640px){.ad{grid-template-columns:1fr}}
+.adv,.dis{border-radius:12px;padding:.3em .9em;border:2px solid}
+.adv{background:var(--okbg);border-color:var(--ok)}.adv>b{color:var(--ok)}
+.dis{background:var(--badbg);border-color:var(--bad)}.dis>b{color:var(--bad)}
+ul{margin:.3em 0;padding-left:1.3em}
+.tip{background:var(--tip);border-left:5px solid var(--tipb);border-radius:8px;padding:.4em .8em;margin:.6em 0}
+details{background:var(--card);border:2px solid var(--bd);border-radius:10px;padding:.4em .8em;margin:.5em 0}
+summary{cursor:pointer;font-weight:600}.ans{color:var(--ok);margin-top:.3em}
+@media print{header,button{display:none}body{background:#fff;color:#000}main{max-width:none}pre,table,.ad,details{break-inside:avoid}details[open]{}.ans{display:block}}
+.fm{background:var(--card);border:2px solid var(--ac);border-radius:10px;padding:.5em 1em;font-family:ui-monospace,Menlo,Consolas,monospace;text-align:center;font-size:1.02em;margin:.6em 0;overflow-x:auto}ol{margin:.3em 0;padding-left:1.4em}.cn{background:var(--okbg);border-left:5px solid var(--ok);border-radius:8px;padding:.4em .8em;margin:.6em 0}img{max-width:100%;height:auto;border-radius:10px;border:2px solid var(--bd);background:#fff}h4{margin:1em 0 .2em;color:var(--ac)}</style>
+</head>
+<body>
+<header>
+  <div class="row"><h1>Python Notes – Complete Python Notes for Beginners</h1><a href="index.html" style="font-size:.85em;color:var(--ac)">← All notes</a><button onclick="window.print()">Print / PDF</button><button id="th">Light / Dark</button></div>
+  <nav><a href="#s1">What is Python and Why Python?</a><a href="#s2">Variables and Data Types</a><a href="#s3">print() and input()</a><a href="#s4">Operators</a><a href="#s5">Strings</a><a href="#s6">if - elif - else</a><a href="#s7">Loops: for and while</a><a href="#s8">List</a><a href="#s9">Tuple</a><a href="#s10">Set</a><a href="#s11">Dictionary</a><a href="#s12">Comprehensions</a><a href="#s13">Functions</a><a href="#s14">Decorators</a><a href="#s15">Generators and Iterators</a><a href="#s16">Exception Handling (try - except)</a><a href="#s17">File Handling</a><a href="#s18">JSON Handling</a><a href="#s19">Class and Object</a><a href="#s20">Advanced OOP (Encapsulation, Polymorphism)</a><a href="#s21">Modules and Packages</a><a href="#s22">datetime Module</a><a href="#s23">Virtual Environment and pip</a><a href="#s24">Regular Expressions (re)</a><a href="#s25">Common Mistakes and Fixes</a><a href="#s26">Business Assignments (10)</a><a href="#s27">Mini Project: Billing Program</a><a href="#s28">Cheat Sheet (Quick Revision)</a><a href="#s29">Practice Questions</a></nav>
+</header>
+<main><section id="s1"><h2>1. What is Python and Why Python?</h2><p>Python is a <b>high-level, interpreted, general-purpose</b> programming language created by Guido van Rossum (1991). Files end with <code>.py</code>.</p><h3>Key Points</h3><ul><li><b>Interpreted</b>: code runs line by line, so errors are easy to find</li><li><b>Dynamically typed</b>: no need to declare the type of a variable</li><li><b>Case-sensitive</b>: <code>Name</code> and <code>name</code> are different</li><li>Uses <b>indentation (4 spaces)</b> instead of brackets { }</li><li>Free, open source and works on Windows, Linux and Mac</li><li>Popular libraries: NumPy, Pandas, Matplotlib, scikit-learn, Django</li></ul><div class="tw"><table><tr><th>Question</th><th>Answer</th></tr><tr><td><b>Why Python?</b></td><td>Simple English-like syntax; beginners learn fast; huge libraries.</td></tr><tr><td><b>For what?</b></td><td>Data analysis, Machine Learning, web apps (Django), automation, scripts.</td></tr><tr><td><b>When to use?</b></td><td>When you want to build something quickly and clearly.</td></tr><tr><td><b>When NOT to use?</b></td><td>Games or mobile apps where raw speed matters most.</td></tr></table></div><h3>Examples</h3><h4>Example 1: Hello program</h4><pre class="c">print(&quot;Hello, Python!&quot;)</pre><div class="ol">Output</div><pre class="o">Hello, Python!</pre><h4>Example 2: Calculator</h4><pre class="c">print(10 + 5 * 2)</pre><div class="ol">Output</div><pre class="o">20</pre><h4>Example 3: Text functions</h4><pre class="c">print(&quot;Python&quot;.upper(), len(&quot;Python&quot;))</pre><div class="ol">Output</div><pre class="o">PYTHON 6</pre><h4>Example 4: Sum of a list</h4><pre class="c">print(sum([10, 20, 30]))</pre><div class="ol">Output</div><pre class="o">60</pre><h4>Example 5: Small loop</h4><pre class="c">for i in range(3):
+    print(&quot;Class&quot;, i + 1)</pre><div class="ol">Output</div><pre class="o">Class 1
+Class 2
+Class 3</pre><div class="tip"><b>Remember:</b> Python code runs top to bottom. One mistake in indentation gives an <b>IndentationError</b>.</div><h3>Quiz (3 MCQs)</h3><details><summary>Python is mainly a(n) ___ language</summary><ol type="A"><li>compiled</li><li>interpreted</li><li>machine</li><li>assembly</li></ol><div class="ans">Answer: B) interpreted</div></details><details><summary>Python file extension</summary><ol type="A"><li>.pt</li><li>.pyt</li><li>.py</li><li>.python</li></ol><div class="ans">Answer: C) .py</div></details><details><summary>Python makes blocks using</summary><ol type="A"><li>brackets</li><li>indentation</li><li>semicolons</li><li>begin-end</li></ol><div class="ans">Answer: B) indentation</div></details></section><section id="s2"><h2>2. Variables and Data Types</h2><p>A <b>variable</b> is a named box that stores a value. Main types: <code>int</code>, <code>float</code>, <code>str</code>, <code>bool</code>.</p><h3>Key Points</h3><ul><li>No declaration needed: <code>age = 25</code> is enough</li><li>Type can change later: the same name can hold a number and then a text</li><li>Naming rules: no spaces, cannot start with a number, no keywords like <code>if</code></li><li>Use <code>snake_case</code> like <code>total_bill</code></li><li><code>type()</code> shows the type</li><li>Conversion: <code>int()</code>, <code>float()</code>, <code>str()</code>, <code>bool()</code></li></ul><h3>Examples</h3><h4>Example 1: int and str</h4><pre class="c">name = &quot;Amit&quot;
+age = 25
+print(name, type(name))
+print(age, type(age))</pre><div class="ol">Output</div><pre class="o">Amit &lt;class &#x27;str&#x27;&gt;
+25 &lt;class &#x27;int&#x27;&gt;</pre><h4>Example 2: float and bool</h4><pre class="c">salary = 45000.50
+active = True
+print(salary, type(salary))
+print(active, type(active))</pre><div class="ol">Output</div><pre class="o">45000.5 &lt;class &#x27;float&#x27;&gt;
+True &lt;class &#x27;bool&#x27;&gt;</pre><h4>Example 3: Multiple assignment</h4><pre class="c">a, b, c = 1, 2, 3
+x = y = 0
+print(a, b, c, x, y)</pre><div class="ol">Output</div><pre class="o">1 2 3 0 0</pre><h4>Example 4: Type conversion</h4><pre class="c">print(int(&quot;25&quot;) + 5)
+print(str(25) + &quot;5&quot;)
+print(float(&quot;3.5&quot;), bool(0), bool(&quot;hi&quot;))</pre><div class="ol">Output</div><pre class="o">30
+255
+3.5 False True</pre><h4>Example 5: Swap two values</h4><pre class="c">a, b = 10, 20
+a, b = b, a
+print(a, b)</pre><div class="ol">Output</div><pre class="o">20 10</pre><div class="tip"><b>Remember:</b> <code>bool(0)</code>, <code>bool("")</code> and <code>bool([])</code> are <code>False</code>. Everything else is <code>True</code>.</div><h3>Quiz (3 MCQs)</h3><details><summary>Valid variable name</summary><ol type="A"><li>2name</li><li>my name</li><li>total_bill</li><li>class</li></ol><div class="ans">Answer: C) total_bill</div></details><details><summary>type(3.5) is</summary><ol type="A"><li>int</li><li>float</li><li>str</li><li>bool</li></ol><div class="ans">Answer: B) float</div></details><details><summary>bool(&quot;&quot;) is</summary><ol type="A"><li>True</li><li>False</li><li>None</li><li>Error</li></ol><div class="ans">Answer: B) False</div></details></section><section id="s3"><h2>3. print() and input()</h2><p><code>print()</code> shows output. <code>input()</code> reads what the user types and <b>always gives a string</b>.</p><h3>Key Points</h3><ul><li><code>print(a, b)</code> puts a space between values</li><li><code>sep</code> changes the separator, <code>end</code> changes what comes at the end (default new line)</li><li>f-string: <code>f"Total {x}"</code> puts variables inside text</li><li><code>input()</code> result is str, so use <code>int()</code> or <code>float()</code> for numbers</li><li><code>\n</code> = new line, <code>\t</code> = tab</li></ul><h3>Examples</h3><h4>Example 1: Print many values</h4><pre class="c">print(&quot;Pen&quot;, 10, &quot;Rs&quot;)</pre><div class="ol">Output</div><pre class="o">Pen 10 Rs</pre><h4>Example 2: sep and end</h4><pre class="c">print(&quot;a&quot;, &quot;b&quot;, &quot;c&quot;, sep=&quot;-&quot;)
+print(&quot;x&quot;, end=&quot; &quot;)
+print(&quot;y&quot;)</pre><div class="ol">Output</div><pre class="o">a-b-c
+x y</pre><h4>Example 3: f-string</h4><pre class="c">item = &quot;Pen&quot;
+price = 10
+print(f&quot;{item} costs Rs {price}&quot;)</pre><div class="ol">Output</div><pre class="o">Pen costs Rs 10</pre><h4>Example 4: input text</h4><pre class="c">name = input(&quot;Enter name: &quot;)
+print(&quot;Welcome&quot;, name)</pre><div class="ol">Output</div><pre class="o">Enter name: Amit
+Welcome Amit</pre><h4>Example 5: input numbers</h4><pre class="c">a = int(input(&quot;First: &quot;))
+b = int(input(&quot;Second: &quot;))
+print(&quot;Sum =&quot;, a + b)</pre><div class="ol">Output</div><pre class="o">First: 10
+Second: 20
+Sum = 30</pre><div class="tip"><b>Remember:</b> Forgetting <code>int()</code> gives <code>"10" + "20" = "1020"</code>, not 30.</div><h3>Quiz (3 MCQs)</h3><details><summary>input() always returns</summary><ol type="A"><li>int</li><li>float</li><li>str</li><li>bool</li></ol><div class="ans">Answer: C) str</div></details><details><summary>print(&quot;a&quot;, &quot;b&quot;, sep=&quot;-&quot;) shows</summary><ol type="A"><li>a b</li><li>a-b</li><li>ab</li><li>a,b</li></ol><div class="ans">Answer: B) a-b</div></details><details><summary>Escape for new line</summary><ol type="A"><li>\t</li><li>\n</li><li>\r</li><li>\\</li></ol><div class="ans">Answer: B) \n</div></details></section><section id="s4"><h2>4. Operators</h2><p>Operators do work on values. Types: arithmetic, comparison, logical, assignment, membership.</p><h3>Key Points</h3><ul><li>Arithmetic: <code>+ - * / // % **</code></li><li><code>/</code> always gives float, <code>//</code> gives the whole-number quotient</li><li>Comparison: <code>== != &gt; &lt; &gt;= &lt;=</code> give True or False</li><li>Logical: <code>and</code>, <code>or</code>, <code>not</code></li><li>Assignment: <code>=  +=  -=  *=  /=</code></li><li>Membership: <code>in</code>, <code>not in</code>. Identity: <code>is</code></li></ul><h3>Examples</h3><h4>Example 1: Arithmetic</h4><pre class="c">print(7 + 3, 7 - 3, 7 * 3, 7 / 2)</pre><div class="ol">Output</div><pre class="o">10 4 21 3.5</pre><h4>Example 2: Floor, remainder, power</h4><pre class="c">print(17 // 5, 17 % 5, 2 ** 3)</pre><div class="ol">Output</div><pre class="o">3 2 8</pre><h4>Example 3: Comparison</h4><pre class="c">price = 50
+print(price == 50, price != 50, price &gt; 40)</pre><div class="ol">Output</div><pre class="o">True False True</pre><h4>Example 4: Logical</h4><pre class="c">price = 50
+qty = 3
+print(price &gt; 40 and qty &lt; 5)
+print(price &gt; 100 or qty == 3)
+print(not qty == 3)</pre><div class="ol">Output</div><pre class="o">True
+True
+False</pre><h4>Example 5: Assignment and in</h4><pre class="c">x = 10
+x += 5
+x *= 2
+print(x)
+print(&quot;a&quot; in &quot;cat&quot;, &quot;z&quot; not in &quot;cat&quot;)</pre><div class="ol">Output</div><pre class="o">30
+True True</pre><div class="tip"><b>Remember:</b> <code>=</code> assigns a value. <code>==</code> compares two values.</div><h3>Quiz (3 MCQs)</h3><details><summary>17 // 5 gives</summary><ol type="A"><li>3</li><li>3.4</li><li>2</li><li>4</li></ol><div class="ans">Answer: A) 3</div></details><details><summary>2 ** 3 gives</summary><ol type="A"><li>6</li><li>5</li><li>8</li><li>9</li></ol><div class="ans">Answer: C) 8</div></details><details><summary>17 % 5 gives</summary><ol type="A"><li>3</li><li>2</li><li>1</li><li>0</li></ol><div class="ans">Answer: B) 2</div></details></section><section id="s5"><h2>5. Strings</h2><p>A string is <b>text</b> inside quotes. It is a sequence of characters, so indexing and slicing work like a list.</p><h3>Key Points</h3><ul><li>Single, double or triple quotes: <code>'a'</code>, <code>"a"</code>, <code>"""multi line"""</code></li><li>Strings are <b>immutable</b>: you cannot change one character, you create a new string</li><li>Slicing: <code>s[start:stop:step]</code></li><li><code>+</code> joins, <code>*</code> repeats, <code>in</code> checks, <code>len()</code> counts</li><li>Methods: <code>upper lower title strip split join replace find count startswith endswith isdigit isalpha</code></li><li>Escapes: <code>\n</code> new line, <code>\t</code> tab</li></ul><h3>Examples</h3><h4>Example 1: Index and slice</h4><pre class="c">s = &quot;Python&quot;
+print(s[0], s[-1])
+print(s[1:4], s[::-1])</pre><div class="ol">Output</div><pre class="o">P n
+yth nohtyP</pre><h4>Example 2: Case and strip</h4><pre class="c">t = &quot;  Hello World  &quot;
+print(t.strip())
+print(t.upper(), t.lower().strip(), t.title().strip())</pre><div class="ol">Output</div><pre class="o">Hello World
+  HELLO WORLD   hello world Hello World</pre><h4>Example 3: split and join</h4><pre class="c">words = &quot;red,green,blue&quot;.split(&quot;,&quot;)
+print(words)
+print(&quot; - &quot;.join(words))</pre><div class="ol">Output</div><pre class="o">[&#x27;red&#x27;, &#x27;green&#x27;, &#x27;blue&#x27;]
+red - green - blue</pre><h4>Example 4: replace, find, count</h4><pre class="c">s = &quot;banana&quot;
+print(s.replace(&quot;a&quot;, &quot;o&quot;))
+print(s.find(&quot;n&quot;), s.count(&quot;a&quot;))</pre><div class="ol">Output</div><pre class="o">bonono
+2 3</pre><h4>Example 5: Checks and format</h4><pre class="c">email = &quot;amit@mail.com&quot;
+print(email.startswith(&quot;amit&quot;), email.endswith(&quot;.com&quot;))
+print(&quot;123&quot;.isdigit(), &quot;abc&quot;.isalpha())
+print(&quot;Total: {:.2f}&quot;.format(12.3456))</pre><div class="ol">Output</div><pre class="o">True True
+True True
+Total: 12.35</pre><div class="tip"><b>Remember:</b> <code>find()</code> gives -1 if not found. <code>index()</code> gives an error.</div><h3>Quiz (3 MCQs)</h3><details><summary>&quot;Python&quot;[1:4] gives</summary><ol type="A"><li>Pyt</li><li>yth</li><li>ytho</li><li>tho</li></ol><div class="ans">Answer: B) yth</div></details><details><summary>Strings are</summary><ol type="A"><li>mutable</li><li>immutable</li><li>lists</li><li>sets</li></ol><div class="ans">Answer: B) immutable</div></details><details><summary>&quot;a,b&quot;.split(&quot;,&quot;) gives</summary><ol type="A"><li>&quot;ab&quot;</li><li>[&quot;a&quot;, &quot;b&quot;]</li><li>(&quot;a&quot;, &quot;b&quot;)</li><li>{a, b}</li></ol><div class="ans">Answer: B) [&quot;a&quot;, &quot;b&quot;]</div></details></section><section id="s6"><h2>6. if - elif - else</h2><p>Used to <b>take decisions</b>. Python checks top to bottom and runs only the first true block.</p><h3>Key Points</h3><ul><li><code>if</code> = first condition, <code>elif</code> = more conditions, <code>else</code> = nothing matched</li><li>Colon <code>:</code> and indentation are compulsory</li><li><b>Nested if</b>: an if inside another if</li><li><b>Ternary</b>: <code>a if condition else b</code> in one line</li><li>Combine conditions with <code>and</code>, <code>or</code></li></ul><h3>Examples</h3><h4>Example 1: Simple if</h4><pre class="c">age = 20
+if age &gt;= 18:
+    print(&quot;Can vote&quot;)</pre><div class="ol">Output</div><pre class="o">Can vote</pre><h4>Example 2: if - else</h4><pre class="c">n = 7
+if n % 2 == 0:
+    print(&quot;Even&quot;)
+else:
+    print(&quot;Odd&quot;)</pre><div class="ol">Output</div><pre class="o">Odd</pre><h4>Example 3: elif grade</h4><pre class="c">marks = 72
+if marks &gt;= 80:
+    print(&quot;A&quot;)
+elif marks &gt;= 60:
+    print(&quot;B&quot;)
+else:
+    print(&quot;C&quot;)</pre><div class="ol">Output</div><pre class="o">B</pre><h4>Example 4: Nested if</h4><pre class="c">user = &quot;admin&quot;
+logged_in = True
+if logged_in:
+    if user == &quot;admin&quot;:
+        print(&quot;Full access&quot;)
+    else:
+        print(&quot;Limited access&quot;)</pre><div class="ol">Output</div><pre class="o">Full access</pre><h4>Example 5: Ternary and logical</h4><pre class="c">bill = 1500
+member = True
+print(&quot;Discount&quot; if bill &gt; 1000 and member else &quot;No discount&quot;)</pre><div class="ol">Output</div><pre class="o">Discount</pre><div class="tip"><b>Remember:</b> Put the <b>most specific</b> condition first in an elif chain.</div><h3>Quiz (3 MCQs)</h3><details><summary>Keyword for a second condition</summary><ol type="A"><li>else if</li><li>elseif</li><li>elif</li><li>elsif</li></ol><div class="ans">Answer: C) elif</div></details><details><summary>An if line ends with a</summary><ol type="A"><li>semicolon</li><li>colon</li><li>dot</li><li>comma</li></ol><div class="ans">Answer: B) colon</div></details><details><summary>&quot;x&quot; if 5 &gt; 3 else &quot;y&quot; gives</summary><ol type="A"><li>x</li><li>y</li><li>True</li><li>Error</li></ol><div class="ans">Answer: A) x</div></details></section><section id="s7"><h2>7. Loops: for and while</h2><p><code>for</code> repeats for each item. <code>while</code> repeats while a condition is true.</p><h3>Key Points</h3><ul><li><code>range(start, stop, step)</code>: stop is <b>not</b> included</li><li><code>break</code> stops the loop, <code>continue</code> skips one round</li><li><code>while</code> needs a variable that changes, or it runs forever</li><li><b>Nested loop</b>: loop inside a loop</li><li>Loop can have <code>else</code> that runs when no break happened</li></ul><h3>Examples</h3><h4>Example 1: for with range</h4><pre class="c">for i in range(1, 4):
+    print(&quot;Bill&quot;, i)</pre><div class="ol">Output</div><pre class="o">Bill 1
+Bill 2
+Bill 3</pre><h4>Example 2: range with step</h4><pre class="c">for i in range(1, 6):
+    print(&quot;2 x&quot;, i, &quot;=&quot;, 2 * i)</pre><div class="ol">Output</div><pre class="o">2 x 1 = 2
+2 x 2 = 4
+2 x 3 = 6
+2 x 4 = 8
+2 x 5 = 10</pre><h4>Example 3: while loop</h4><pre class="c">stock = 3
+while stock &gt; 0:
+    print(&quot;Left:&quot;, stock)
+    stock -= 1</pre><div class="ol">Output</div><pre class="o">Left: 3
+Left: 2
+Left: 1</pre><h4>Example 4: break and continue</h4><pre class="c">for n in range(1, 8):
+    if n == 3:
+        continue
+    if n == 6:
+        break
+    print(n)</pre><div class="ol">Output</div><pre class="o">1
+2
+4
+5</pre><h4>Example 5: Nested loop (pattern)</h4><pre class="c">for row in range(1, 4):
+    for col in range(row):
+        print(&quot;*&quot;, end=&quot;&quot;)
+    print()</pre><div class="ol">Output</div><pre class="o">*
+**
+***</pre><div class="tip"><b>Remember:</b> In <code>while</code>, always change the variable (<code>stock -= 1</code>) or the loop never ends.</div><h3>Quiz (3 MCQs)</h3><details><summary>range(1, 4) gives</summary><ol type="A"><li>1 2 3 4</li><li>1 2 3</li><li>0 1 2 3</li><li>2 3 4</li></ol><div class="ans">Answer: B) 1 2 3</div></details><details><summary>break</summary><ol type="A"><li>skips one round</li><li>stops the loop</li><li>restarts</li><li>exits program</li></ol><div class="ans">Answer: B) stops the loop</div></details><details><summary>while loop runs</summary><ol type="A"><li>once</li><li>while condition is True</li><li>always forever</li><li>never</li></ol><div class="ans">Answer: B) while condition is True</div></details></section><section id="s8"><h2>8. List</h2><p>A list stores <b>many values in one variable</b>. Ordered, <b>changeable</b>, allows duplicates. Index starts from <b>0</b>, <code>-1</code> is the last item.</p><h3>Key Points</h3><ul><li>Create with <code>[ ]</code>; can hold mixed types</li><li>Slicing: <code>items[1:3]</code> (stop not included), <code>items[::-1]</code> reverses</li><li>Add: <code>append, insert, extend</code></li><li>Remove: <code>remove, pop, del, clear</code></li><li>Others: <code>sort, reverse, count, index, len, sum, min, max</code></li><li><b>List comprehension</b>: short way to build a list</li></ul><h3>Examples</h3><h4>Example 1: Index and slice</h4><pre class="c">items = [&quot;Pen&quot;, &quot;Book&quot;, &quot;Bag&quot;, &quot;Pencil&quot;]
+print(items[0], items[-1])
+print(items[1:3])
+print(items[::-1])</pre><div class="ol">Output</div><pre class="o">Pen Pencil
+[&#x27;Book&#x27;, &#x27;Bag&#x27;]
+[&#x27;Pencil&#x27;, &#x27;Bag&#x27;, &#x27;Book&#x27;, &#x27;Pen&#x27;]</pre><h4>Example 2: Add items</h4><pre class="c">items = [&quot;Pen&quot;]
+items.append(&quot;Book&quot;)
+items.insert(0, &quot;Bag&quot;)
+items.extend([&quot;Ink&quot;, &quot;Tape&quot;])
+print(items)</pre><div class="ol">Output</div><pre class="o">[&#x27;Bag&#x27;, &#x27;Pen&#x27;, &#x27;Book&#x27;, &#x27;Ink&#x27;, &#x27;Tape&#x27;]</pre><h4>Example 3: Remove items</h4><pre class="c">items = [&quot;Pen&quot;, &quot;Book&quot;, &quot;Bag&quot;, &quot;Ink&quot;]
+items.remove(&quot;Book&quot;)
+print(items.pop())
+del items[0]
+print(items)</pre><div class="ol">Output</div><pre class="o">Ink
+[&#x27;Bag&#x27;]</pre><h4>Example 4: Sort and count</h4><pre class="c">nums = [30, 10, 20, 10]
+nums.sort()
+print(nums, nums.count(10), nums.index(20))
+print(sum(nums), min(nums), max(nums))</pre><div class="ol">Output</div><pre class="o">[10, 10, 20, 30] 2 2
+70 10 30</pre><h4>Example 5: Loop and comprehension</h4><pre class="c">prices = [10, 20, 30]
+with_gst = [p * 1.18 for p in prices]
+print(with_gst)
+for p in prices:
+    print(&quot;Price&quot;, p)</pre><div class="ol">Output</div><pre class="o">[11.799999999999999, 23.599999999999998, 35.4]
+Price 10
+Price 20
+Price 30</pre><div class="tip"><b>Remember:</b> <code>remove(x)</code> deletes by <b>value</b>, <code>pop(i)</code> deletes by <b>index</b> and returns it.</div><h3>Quiz (3 MCQs)</h3><details><summary>items[-1] is the</summary><ol type="A"><li>first</li><li>last</li><li>second</li><li>error</li></ol><div class="ans">Answer: B) last</div></details><details><summary>Add at the end with</summary><ol type="A"><li>insert</li><li>append</li><li>add</li><li>push</li></ol><div class="ans">Answer: B) append</div></details><details><summary>pop(0) removes the</summary><ol type="A"><li>last</li><li>by value</li><li>first item</li><li>all</li></ol><div class="ans">Answer: C) first item</div></details></section><section id="s9"><h2>9. Tuple</h2><p>A tuple is like a list but <b>cannot be changed</b> (immutable). Written with <code>( )</code>.</p><h3>Key Points</h3><ul><li>Ordered, allows duplicates, index from 0</li><li>Faster and safer for fixed data (coordinates, days of week)</li><li>Only <code>count()</code> and <code>index()</code> methods</li><li>One-item tuple needs a comma: <code>(5,)</code></li><li>Can be unpacked into variables</li><li>Functions can return many values as a tuple</li></ul><h3>Examples</h3><h4>Example 1: Create and index</h4><pre class="c">point = (10, 20, 30)
+print(point[0], point[-1], len(point))</pre><div class="ol">Output</div><pre class="o">10 30 3</pre><h4>Example 2: Cannot change</h4><pre class="c">point = (10, 20)
+try:
+    point[0] = 99
+except TypeError:
+    print(&quot;Tuple cannot be changed&quot;)</pre><div class="ol">Output</div><pre class="o">Tuple cannot be changed</pre><h4>Example 3: Unpacking</h4><pre class="c">name, city = (&quot;Amit&quot;, &quot;Pune&quot;)
+print(name, city)</pre><div class="ol">Output</div><pre class="o">Amit Pune</pre><h4>Example 4: count, index, min, max</h4><pre class="c">t = (4, 2, 4, 9)
+print(t.count(4), t.index(9), min(t), max(t))</pre><div class="ol">Output</div><pre class="o">2 3 2 9</pre><h4>Example 5: Return many values</h4><pre class="c">def stats(a, b):
+    return a + b, a * b
+
+print(stats(3, 4))</pre><div class="ol">Output</div><pre class="o">(7, 12)</pre><div class="tip"><b>Remember:</b> Need to change it? Convert: <code>list(t)</code>, edit, then <code>tuple(l)</code>.</div><h3>Quiz (3 MCQs)</h3><details><summary>Tuple is</summary><ol type="A"><li>changeable</li><li>immutable</li><li>unique</li><li>key-value</li></ol><div class="ans">Answer: B) immutable</div></details><details><summary>One-item tuple</summary><ol type="A"><li>(5)</li><li>(5,)</li><li>[5]</li><li>{5}</li></ol><div class="ans">Answer: B) (5,)</div></details><details><summary>After t = (1, 2), t[0] = 9 gives</summary><ol type="A"><li>(9, 2)</li><li>TypeError</li><li>None</li><li>1</li></ol><div class="ans">Answer: B) TypeError</div></details></section><section id="s10"><h2>10. Set</h2><p>A set stores <b>unique values</b> only, with <b>no order</b> and no index. Written with <code>{ }</code>.</p><h3>Key Points</h3><ul><li>Duplicates are removed automatically</li><li>No indexing; you cannot do <code>s[0]</code></li><li>Add: <code>add, update</code>. Remove: <code>remove, discard, pop</code></li><li>Maths operations: union <code>|</code>, intersection <code>&amp;</code>, difference <code>-</code></li><li>Very fast for membership check with <code>in</code></li><li>Empty set is <code>set()</code>, because <code>{}</code> is an empty dict</li></ul><div class="tw"><table><tr><th></th><th>List</th><th>Tuple</th><th>Set</th><th>Dict</th></tr><tr><td>Brackets</td><td>[ ]</td><td>( )</td><td>{ }</td><td>{k: v}</td></tr><tr><td>Ordered</td><td>Yes</td><td>Yes</td><td>No</td><td>Yes</td></tr><tr><td>Changeable</td><td>Yes</td><td>No</td><td>Yes</td><td>Yes</td></tr><tr><td>Duplicates</td><td>Yes</td><td>Yes</td><td>No</td><td>Keys: No</td></tr></table></div><h3>Examples</h3><h4>Example 1: Remove duplicates</h4><pre class="c">ids = [1, 2, 2, 3, 3, 3]
+print(set(ids))
+print(len(set(ids)))</pre><div class="ol">Output</div><pre class="o">{1, 2, 3}
+3</pre><h4>Example 2: add and discard</h4><pre class="c">s = {1, 2, 3}
+s.add(4)
+s.add(2)
+s.discard(1)
+print(s)</pre><div class="ol">Output</div><pre class="o">{2, 3, 4}</pre><h4>Example 3: Union and intersection</h4><pre class="c">a = {1, 2, 3}
+b = {3, 4, 5}
+print(a | b)
+print(a &amp; b)</pre><div class="ol">Output</div><pre class="o">{1, 2, 3, 4, 5}
+{3}</pre><h4>Example 4: Difference</h4><pre class="c">a = {1, 2, 3}
+b = {3, 4, 5}
+print(a - b)
+print(a ^ b)</pre><div class="ol">Output</div><pre class="o">{1, 2}
+{1, 2, 4, 5}</pre><h4>Example 5: Membership and subset</h4><pre class="c">s = {10, 20, 30}
+print(20 in s)
+print({10, 20}.issubset(s))</pre><div class="ol">Output</div><pre class="o">True
+True</pre><div class="tip"><b>Remember:</b> <code>remove()</code> gives an error if the value is missing. <code>discard()</code> does not.</div><h3>Quiz (3 MCQs)</h3><details><summary>len(set([1, 1, 2])) is</summary><ol type="A"><li>3</li><li>2</li><li>1</li><li>0</li></ol><div class="ans">Answer: B) 2</div></details><details><summary>Empty set is</summary><ol type="A"><li>{}</li><li>set()</li><li>[]</li><li>()</li></ol><div class="ans">Answer: B) set()</div></details><details><summary>{1, 2} &amp; {2, 3} is</summary><ol type="A"><li>{2}</li><li>{1, 2, 3}</li><li>{1}</li><li>{3}</li></ol><div class="ans">Answer: A) {2}</div></details></section><section id="s11"><h2>11. Dictionary</h2><p>A dictionary stores <b>key : value</b> pairs. Fast lookup by key, like a phone book.</p><h3>Key Points</h3><ul><li>Keys are <b>unique</b> and cannot change type (str, int, tuple); values can be anything</li><li>Access: <code>d["key"]</code> or safer <code>d.get("key")</code></li><li>Add or update: <code>d["key"] = value</code></li><li>Remove: <code>pop, del, clear</code></li><li>Loop with <code>keys(), values(), items()</code></li><li>Values can be lists or other dictionaries (nested)</li></ul><h3>Examples</h3><h4>Example 1: Create and access</h4><pre class="c">p = {&quot;name&quot;: &quot;Pen&quot;, &quot;price&quot;: 10}
+print(p[&quot;name&quot;], p[&quot;price&quot;])</pre><div class="ol">Output</div><pre class="o">Pen 10</pre><h4>Example 2: Add, update, delete</h4><pre class="c">p = {&quot;name&quot;: &quot;Pen&quot;, &quot;price&quot;: 10}
+p[&quot;stock&quot;] = 50
+p[&quot;price&quot;] = 12
+del p[&quot;name&quot;]
+print(p)</pre><div class="ol">Output</div><pre class="o">{&#x27;price&#x27;: 12, &#x27;stock&#x27;: 50}</pre><h4>Example 3: Loop</h4><pre class="c">p = {&quot;name&quot;: &quot;Pen&quot;, &quot;price&quot;: 10}
+for k, v in p.items():
+    print(k, &quot;=&quot;, v)
+print(list(p.keys()), list(p.values()))</pre><div class="ol">Output</div><pre class="o">name = Pen
+price = 10
+[&#x27;name&#x27;, &#x27;price&#x27;] [&#x27;Pen&#x27;, 10]</pre><h4>Example 4: get and in</h4><pre class="c">p = {&quot;name&quot;: &quot;Pen&quot;}
+print(p.get(&quot;color&quot;, &quot;N/A&quot;))
+print(&quot;name&quot; in p)</pre><div class="ol">Output</div><pre class="o">N/A
+True</pre><h4>Example 5: Nested and counting</h4><pre class="c">stock = {&quot;Pen&quot;: {&quot;qty&quot;: 5}, &quot;Book&quot;: {&quot;qty&quot;: 2}}
+print(stock[&quot;Pen&quot;][&quot;qty&quot;])
+count = {}
+for w in [&quot;a&quot;, &quot;b&quot;, &quot;a&quot;]:
+    count[w] = count.get(w, 0) + 1
+print(count)</pre><div class="ol">Output</div><pre class="o">5
+{&#x27;a&#x27;: 2, &#x27;b&#x27;: 1}</pre><div class="tip"><b>Remember:</b> <code>d["missing"]</code> gives <b>KeyError</b>; <code>d.get("missing")</code> gives None.</div><h3>Quiz (3 MCQs)</h3><details><summary>d.get(&quot;x&quot;) when missing gives</summary><ol type="A"><li>KeyError</li><li>None</li><li>0</li><li>empty text</li></ol><div class="ans">Answer: B) None</div></details><details><summary>Dictionary keys must be</summary><ol type="A"><li>unique</li><li>duplicate</li><li>lists</li><li>floats only</li></ol><div class="ans">Answer: A) unique</div></details><details><summary>d.items() gives</summary><ol type="A"><li>keys</li><li>values</li><li>key-value pairs</li><li>length</li></ol><div class="ans">Answer: C) key-value pairs</div></details></section><section id="s12"><h2>12. Comprehensions</h2><p>A comprehension builds a list, dict or set in <b>one line</b>.</p><h3>Key Points</h3><ul><li>List: <code>[expr for x in items]</code></li><li>With condition: <code>[x for x in items if x &gt; 5]</code></li><li>With if-else: <code>[a if cond else b for x in items]</code></li><li>Dict: <code>{k: v for ...}</code>, Set: <code>{x for ...}</code></li><li>Generator expression uses ( ): <code>sum(x*x for x in items)</code></li></ul><h3>Examples</h3><h4>Example 1: List comprehension</h4><pre class="c">nums = [1, 2, 3, 4]
+print([n * n for n in nums])</pre><div class="ol">Output</div><pre class="o">[1, 4, 9, 16]</pre><h4>Example 2: With condition</h4><pre class="c">print([n for n in range(1, 11) if n % 2 == 0])</pre><div class="ol">Output</div><pre class="o">[2, 4, 6, 8, 10]</pre><h4>Example 3: if-else inside</h4><pre class="c">marks = [45, 80, 62]
+print([&quot;Pass&quot; if m &gt;= 50 else &quot;Fail&quot; for m in marks])</pre><div class="ol">Output</div><pre class="o">[&#x27;Fail&#x27;, &#x27;Pass&#x27;, &#x27;Pass&#x27;]</pre><h4>Example 4: Dict comprehension</h4><pre class="c">names = [&quot;Pen&quot;, &quot;Book&quot;]
+print({n: len(n) for n in names})</pre><div class="ol">Output</div><pre class="o">{&#x27;Pen&#x27;: 3, &#x27;Book&#x27;: 4}</pre><h4>Example 5: Set and generator</h4><pre class="c">print({n % 3 for n in range(10)})
+print(sum(n * n for n in range(1, 4)))</pre><div class="ol">Output</div><pre class="o">{0, 1, 2}
+14</pre><div class="tip"><b>Remember:</b> If the comprehension becomes hard to read, use a normal loop.</div><h3>Quiz (3 MCQs)</h3><details><summary>[n * 2 for n in [1, 2]] is</summary><ol type="A"><li>[1, 2]</li><li>[2, 4]</li><li>[2, 2]</li><li>(2, 4)</li></ol><div class="ans">Answer: B) [2, 4]</div></details><details><summary>{n: n for n in range(2)} is</summary><ol type="A"><li>{0: 0, 1: 1}</li><li>[0, 1]</li><li>{0, 1}</li><li>(0, 1)</li></ol><div class="ans">Answer: A) {0: 0, 1: 1}</div></details><details><summary>Comprehension is mainly for</summary><ol type="A"><li>short building of collections</li><li>only loops</li><li>files</li><li>errors</li></ol><div class="ans">Answer: A) short building of collections</div></details></section><section id="s13"><h2>13. Functions</h2><p>A function is a <b>reusable block of code</b>. Define with <code>def</code>, call by name, <code>return</code> sends back the result.</p><h3>Key Points</h3><ul><li><b>Parameters</b> are in the definition, <b>arguments</b> are values passed in the call</li><li><b>Default value</b>: <code>def f(gst=18)</code></li><li><b>Keyword arguments</b>: <code>f(qty=3)</code>, order does not matter</li><li><code>*args</code> = any number of values, <code>**kwargs</code> = any number of key=value</li><li><b>lambda</b> = small one-line function</li><li>Variables made inside a function are <b>local</b>; they exist only there</li></ul><h3>Examples</h3><h4>Example 1: Simple function</h4><pre class="c">def greet(name):
+    print(&quot;Hello&quot;, name)
+
+greet(&quot;Amit&quot;)</pre><div class="ol">Output</div><pre class="o">Hello Amit</pre><h4>Example 2: return and default</h4><pre class="c">def final_bill(price, qty, gst=18):
+    total = price * qty
+    return total + total * gst / 100
+
+print(final_bill(50, 3))
+print(final_bill(50, 3, 5))</pre><div class="ol">Output</div><pre class="o">177.0
+157.5</pre><h4>Example 3: Keyword arguments</h4><pre class="c">def info(name, city):
+    print(name, &quot;from&quot;, city)
+
+info(city=&quot;Pune&quot;, name=&quot;Amit&quot;)</pre><div class="ol">Output</div><pre class="o">Amit from Pune</pre><h4>Example 4: *args and **kwargs</h4><pre class="c">def total(*nums):
+    return sum(nums)
+
+def show(**data):
+    print(data)
+
+print(total(1, 2, 3, 4))
+show(a=1, b=2)</pre><div class="ol">Output</div><pre class="o">10
+{&#x27;a&#x27;: 1, &#x27;b&#x27;: 2}</pre><h4>Example 5: lambda, map, filter</h4><pre class="c">sq = lambda x: x * x
+print(sq(5))
+print(list(map(lambda x: x * 2, [1, 2, 3])))
+print(list(filter(lambda x: x &gt; 1, [1, 2, 3])))</pre><div class="ol">Output</div><pre class="o">25
+[2, 4, 6]
+[2, 3]</pre><div class="tip"><b>Remember:</b> <code>return</code> gives the value back; <code>print</code> only shows it. A function without return gives <code>None</code>.</div><h3>Quiz (3 MCQs)</h3><details><summary>Keyword to define a function</summary><ol type="A"><li>func</li><li>def</li><li>function</li><li>lambda</li></ol><div class="ans">Answer: B) def</div></details><details><summary>*args collects</summary><ol type="A"><li>a dict</li><li>any number of values</li><li>one value</li><li>a string</li></ol><div class="ans">Answer: B) any number of values</div></details><details><summary>Function without return gives</summary><ol type="A"><li>0</li><li>None</li><li>empty text</li><li>Error</li></ol><div class="ans">Answer: B) None</div></details></section><section id="s14"><h2>14. Decorators</h2><p>A decorator <b>adds extra work around a function</b> without changing the function. It is written with <code>@name</code> above the function.</p><h3>Key Points</h3><ul><li>A function can be passed to another function and returned</li><li>The decorator takes a function and returns a new <code>wrapper</code> function</li><li><code>@deco</code> above <code>def f</code> is the same as <code>f = deco(f)</code></li><li>Use <code>*args, **kwargs</code> so the wrapper accepts any arguments</li><li><code>functools.wraps</code> keeps the original name and docstring</li><li>Real uses: login check, logging, timing</li></ul><h3>Examples</h3><h4>Example 1: Simple decorator</h4><pre class="c">def shout(func):
+    def wrapper():
+        print(&quot;Start&quot;)
+        func()
+        print(&quot;End&quot;)
+    return wrapper
+
+@shout
+def hello():
+    print(&quot;Hello&quot;)
+
+hello()</pre><div class="ol">Output</div><pre class="o">Start
+Hello
+End</pre><h4>Example 2: With arguments</h4><pre class="c">def log(func):
+    def wrapper(*args, **kwargs):
+        print(&quot;Calling&quot;, func.__name__)
+        return func(*args, **kwargs)
+    return wrapper
+
+@log
+def add(a, b):
+    return a + b
+
+print(add(2, 3))</pre><div class="ol">Output</div><pre class="o">Calling add
+5</pre><h4>Example 3: Login check</h4><pre class="c">def login_required(func):
+    def wrapper(user):
+        if user != &quot;admin&quot;:
+            print(&quot;Access denied&quot;)
+            return
+        return func(user)
+    return wrapper
+
+@login_required
+def delete_product(user):
+    print(&quot;Product deleted by&quot;, user)
+
+delete_product(&quot;staff&quot;)
+delete_product(&quot;admin&quot;)</pre><div class="ol">Output</div><pre class="o">Access denied
+Product deleted by admin</pre><h4>Example 4: functools.wraps</h4><pre class="c">from functools import wraps
+
+def tag(func):
+    @wraps(func)
+    def wrapper(*args, **kwargs):
+        return func(*args, **kwargs)
+    return wrapper
+
+@tag
+def sample():
+    &quot;Sample doc&quot;
+    pass
+
+print(sample.__name__, sample.__doc__)</pre><div class="ol">Output</div><pre class="o">sample Sample doc</pre><h4>Example 5: Decorator with parameter</h4><pre class="c">def repeat(n):
+    def deco(func):
+        def wrapper():
+            for _ in range(n):
+                func()
+        return wrapper
+    return deco
+
+@repeat(3)
+def hi():
+    print(&quot;Hi&quot;)
+
+hi()</pre><div class="ol">Output</div><pre class="o">Hi
+Hi
+Hi</pre><div class="tip"><b>Remember:</b> Without <code>return wrapper</code> the decorated function becomes <code>None</code>.</div><h3>Quiz (3 MCQs)</h3><details><summary>Decorator is written with</summary><ol type="A"><li>#</li><li>@</li><li>$</li><li>&amp;</li></ol><div class="ans">Answer: B) @</div></details><details><summary>A decorator takes</summary><ol type="A"><li>a function</li><li>a list</li><li>a file</li><li>a number</li></ol><div class="ans">Answer: A) a function</div></details><details><summary>*args in wrapper</summary><ol type="A"><li>accepts any arguments</li><li>stops function</li><li>prints</li><li>imports</li></ol><div class="ans">Answer: A) accepts any arguments</div></details></section><section id="s15"><h2>15. Generators and Iterators</h2><p>A <b>generator</b> gives values <b>one at a time</b> using <code>yield</code>, so it saves memory.</p><h3>Key Points</h3><ul><li><code>yield</code> gives a value and <b>pauses</b> the function; next call continues</li><li>Use a generator for big data; a list would fill the memory</li><li>Generator expression: <code>(x for x in items)</code></li><li><code>iter()</code> makes an iterator, <code>next()</code> gets the next value</li><li>When values finish, Python raises <code>StopIteration</code></li></ul><h3>Examples</h3><h4>Example 1: yield</h4><pre class="c">def count_up(n):
+    i = 1
+    while i &lt;= n:
+        yield i
+        i += 1
+
+for x in count_up(3):
+    print(x)</pre><div class="ol">Output</div><pre class="o">1
+2
+3</pre><h4>Example 2: next() on generator</h4><pre class="c">g = (n * n for n in range(1, 4))
+print(next(g), next(g), next(g))</pre><div class="ol">Output</div><pre class="o">1 4 9</pre><h4>Example 3: iter and StopIteration</h4><pre class="c">it = iter([10, 20])
+print(next(it))
+print(next(it))
+try:
+    next(it)
+except StopIteration:
+    print(&quot;No more items&quot;)</pre><div class="ol">Output</div><pre class="o">10
+20
+No more items</pre><h4>Example 4: Sum without a list</h4><pre class="c">print(sum(n for n in range(1, 101)))</pre><div class="ol">Output</div><pre class="o">5050</pre><h4>Example 5: Fibonacci generator</h4><pre class="c">def fib(n):
+    a, b = 0, 1
+    for _ in range(n):
+        yield a
+        a, b = b, a + b
+
+print(list(fib(7)))</pre><div class="ol">Output</div><pre class="o">[0, 1, 1, 2, 3, 5, 8]</pre><div class="tip"><b>Remember:</b> A generator can be used <b>only once</b>. Create it again to reuse.</div><h3>Quiz (3 MCQs)</h3><details><summary>yield</summary><ol type="A"><li>ends the function</li><li>gives a value and pauses</li><li>returns a list</li><li>prints</li></ol><div class="ans">Answer: B) gives a value and pauses</div></details><details><summary>Generators are good for</summary><ol type="A"><li>saving memory</li><li>sorting</li><li>printing</li><li>errors</li></ol><div class="ans">Answer: A) saving memory</div></details><details><summary>next() on a finished iterator</summary><ol type="A"><li>returns None</li><li>raises StopIteration</li><li>returns 0</li><li>restarts</li></ol><div class="ans">Answer: B) raises StopIteration</div></details></section><section id="s16"><h2>16. Exception Handling (try - except)</h2><p>An <b>exception</b> is a runtime error that stops the program. <code>try / except</code> catches it so the program keeps running.</p><h3>Key Points</h3><ul><li>Common errors: <code>ValueError, ZeroDivisionError, TypeError, KeyError, IndexError, FileNotFoundError</code></li><li><code>except</code> can be specific; use many except blocks</li><li><code>else</code> runs when no error, <code>finally</code> runs <b>always</b></li><li><code>raise</code> creates your own error</li><li>Catch <b>specific</b> errors, not everything</li></ul><h3>Examples</h3><h4>Example 1: ValueError</h4><pre class="c">try:
+    qty = int(&quot;abc&quot;)
+except ValueError:
+    print(&quot;Please enter a number&quot;)</pre><div class="ol">Output</div><pre class="o">Please enter a number</pre><h4>Example 2: ZeroDivisionError</h4><pre class="c">try:
+    print(100 / 0)
+except ZeroDivisionError:
+    print(&quot;Cannot divide by zero&quot;)</pre><div class="ol">Output</div><pre class="o">Cannot divide by zero</pre><h4>Example 3: else and finally</h4><pre class="c">try:
+    n = int(&quot;5&quot;)
+except ValueError:
+    print(&quot;Bad input&quot;)
+else:
+    print(&quot;Good:&quot;, n)
+finally:
+    print(&quot;Done&quot;)</pre><div class="ol">Output</div><pre class="o">Good: 5
+Done</pre><h4>Example 4: raise your own error</h4><pre class="c">def set_age(age):
+    if age &lt; 0:
+        raise ValueError(&quot;Age cannot be negative&quot;)
+    return age
+
+try:
+    set_age(-5)
+except ValueError as e:
+    print(&quot;Error:&quot;, e)</pre><div class="ol">Output</div><pre class="o">Error: Age cannot be negative</pre><h4>Example 5: Check many values</h4><pre class="c">for v in [&quot;10&quot;, &quot;x&quot;, &quot;30&quot;]:
+    try:
+        print(int(v) * 2)
+    except ValueError:
+        print(v, &quot;is not a number&quot;)</pre><div class="ol">Output</div><pre class="o">20
+x is not a number
+60</pre><div class="tip"><b>Remember:</b> <code>except Exception as e</code> shows the message in <code>e</code>.</div><h3>Quiz (3 MCQs)</h3><details><summary>Block that always runs</summary><ol type="A"><li>try</li><li>except</li><li>finally</li><li>else</li></ol><div class="ans">Answer: C) finally</div></details><details><summary>int(&quot;abc&quot;) raises</summary><ol type="A"><li>TypeError</li><li>ValueError</li><li>KeyError</li><li>IndexError</li></ol><div class="ans">Answer: B) ValueError</div></details><details><summary>Keyword to create an error</summary><ol type="A"><li>throw</li><li>raise</li><li>error</li><li>make</li></ol><div class="ans">Answer: B) raise</div></details></section><section id="s17"><h2>17. File Handling</h2><p>File handling lets the program <b>save data permanently</b> and read it later. Open a file with <code>open(name, mode)</code>.</p><h3>Key Points</h3><ul><li>Modes: <code>"r"</code> read, <code>"w"</code> write (erases old data), <code>"a"</code> append, <code>"r+"</code> read and write</li><li>Always use <code>with open(...) as f:</code>, it <b>closes the file automatically</b></li><li>Read: <code>read()</code> whole, <code>readline()</code> one line, <code>readlines()</code> list of lines</li><li>Write: <code>write()</code> text only; add <code>\n</code> for a new line</li><li>Missing file in "r" mode gives <b>FileNotFoundError</b></li><li><code>os</code> module: <code>os.path.exists()</code>, <code>os.remove()</code></li></ul><h3>Examples</h3><h4>Example 1: Write a file</h4><pre class="c">with open(&quot;bills.txt&quot;, &quot;w&quot;) as f:
+    f.write(&quot;Bill 1: 100\n&quot;)
+    f.write(&quot;Bill 2: 250\n&quot;)
+print(&quot;File written&quot;)</pre><div class="ol">Output</div><pre class="o">File written</pre><h4>Example 2: Read the whole file</h4><pre class="c">with open(&quot;bills.txt&quot;, &quot;r&quot;) as f:
+    print(f.read())</pre><div class="ol">Output</div><pre class="o">Bill 1: 100
+Bill 2: 250</pre><h4>Example 3: Append a line</h4><pre class="c">with open(&quot;bills.txt&quot;, &quot;a&quot;) as f:
+    f.write(&quot;Bill 3: 75\n&quot;)
+with open(&quot;bills.txt&quot;) as f:
+    print(f.readlines())</pre><div class="ol">Output</div><pre class="o">[&#x27;Bill 1: 100\n&#x27;, &#x27;Bill 2: 250\n&#x27;, &#x27;Bill 3: 75\n&#x27;]</pre><h4>Example 4: Read line by line and total</h4><pre class="c">total = 0
+with open(&quot;bills.txt&quot;) as f:
+    for line in f:
+        amount = int(line.split(&quot;:&quot;)[1])
+        total += amount
+        print(line.strip())
+print(&quot;Total:&quot;, total)</pre><div class="ol">Output</div><pre class="o">Bill 1: 100
+Bill 2: 250
+Bill 3: 75
+Total: 425</pre><h4>Example 5: Missing file, exists, delete</h4><pre class="c">import os
+try:
+    open(&quot;missing.txt&quot;)
+except FileNotFoundError:
+    print(&quot;File not found&quot;)
+print(os.path.exists(&quot;bills.txt&quot;))
+os.remove(&quot;bills.txt&quot;)
+print(os.path.exists(&quot;bills.txt&quot;))</pre><div class="ol">Output</div><pre class="o">File not found
+True
+False</pre><h4>Example 6: CSV file</h4><pre class="c">import csv
+with open(&quot;items.csv&quot;, &quot;w&quot;, newline=&quot;&quot;) as f:
+    w = csv.writer(f)
+    w.writerow([&quot;name&quot;, &quot;price&quot;])
+    w.writerow([&quot;Pen&quot;, 10])
+with open(&quot;items.csv&quot;) as f:
+    for row in csv.reader(f):
+        print(row)</pre><div class="ol">Output</div><pre class="o">[&#x27;name&#x27;, &#x27;price&#x27;]
+[&#x27;Pen&#x27;, &#x27;10&#x27;]</pre><div class="tip"><b>Remember:</b> <code>"w"</code> mode <b>deletes the old content</b>. Use <code>"a"</code> to keep it.</div><h3>Quiz (3 MCQs)</h3><details><summary>Mode that erases old data</summary><ol type="A"><li>r</li><li>w</li><li>a</li><li>r+</li></ol><div class="ans">Answer: B) w</div></details><details><summary>Why use with open()</summary><ol type="A"><li>faster</li><li>closes file automatically</li><li>encrypts</li><li>no error</li></ol><div class="ans">Answer: B) closes file automatically</div></details><details><summary>Reading a missing file raises</summary><ol type="A"><li>ValueError</li><li>FileNotFoundError</li><li>KeyError</li><li>None</li></ol><div class="ans">Answer: B) FileNotFoundError</div></details></section><section id="s18"><h2>18. JSON Handling</h2><p>JSON is a text format to <b>store and share data</b> (APIs, config files). Python has the built-in <code>json</code> module.</p><h3>Key Points</h3><ul><li><code>dumps()</code> Python to JSON text, <code>loads()</code> JSON text to Python</li><li><code>dump()</code> writes to a file, <code>load()</code> reads from a file</li><li>JSON object = Python dict, JSON array = list</li><li><code>True</code> becomes <code>true</code>, <code>None</code> becomes <code>null</code></li><li><code>indent=2</code> makes the text easy to read</li><li>Django REST Framework sends and receives data in JSON</li></ul><h3>Examples</h3><h4>Example 1: dumps</h4><pre class="c">import json
+data = {&quot;name&quot;: &quot;Pen&quot;, &quot;price&quot;: 10}
+print(json.dumps(data))</pre><div class="ol">Output</div><pre class="o">{&quot;name&quot;: &quot;Pen&quot;, &quot;price&quot;: 10}</pre><h4>Example 2: loads</h4><pre class="c">import json
+text = &#x27;{&quot;name&quot;: &quot;Pen&quot;, &quot;price&quot;: 10}&#x27;
+d = json.loads(text)
+print(d[&quot;name&quot;], type(d))</pre><div class="ol">Output</div><pre class="o">Pen &lt;class &#x27;dict&#x27;&gt;</pre><h4>Example 3: indent</h4><pre class="c">import json
+print(json.dumps({&quot;items&quot;: [&quot;Pen&quot;, &quot;Book&quot;], &quot;total&quot;: 30}, indent=2))</pre><div class="ol">Output</div><pre class="o">{
+  &quot;items&quot;: [
+    &quot;Pen&quot;,
+    &quot;Book&quot;
+  ],
+  &quot;total&quot;: 30
+}</pre><h4>Example 4: Save and load file</h4><pre class="c">import json
+with open(&quot;products.json&quot;, &quot;w&quot;) as f:
+    json.dump([{&quot;name&quot;: &quot;Pen&quot;, &quot;price&quot;: 10}], f)
+with open(&quot;products.json&quot;) as f:
+    print(json.load(f))</pre><div class="ol">Output</div><pre class="o">[{&#x27;name&#x27;: &#x27;Pen&#x27;, &#x27;price&#x27;: 10}]</pre><h4>Example 5: List of dicts</h4><pre class="c">import json
+products = json.loads(&#x27;[{&quot;name&quot;: &quot;Pen&quot;, &quot;price&quot;: 10}, {&quot;name&quot;: &quot;Book&quot;, &quot;price&quot;: 50}]&#x27;)
+print(sum(p[&quot;price&quot;] for p in products))</pre><div class="ol">Output</div><pre class="o">60</pre><h4>Example 6: True and None</h4><pre class="c">import json
+print(json.dumps({&quot;active&quot;: True, &quot;note&quot;: None}))</pre><div class="ol">Output</div><pre class="o">{&quot;active&quot;: true, &quot;note&quot;: null}</pre><div class="tip"><b>Remember:</b> JSON keys must be strings and use <b>double quotes</b>.</div><h3>Quiz (3 MCQs)</h3><details><summary>json.loads()</summary><ol type="A"><li>dict to text</li><li>text to Python</li><li>file to text</li><li>list to set</li></ol><div class="ans">Answer: B) text to Python</div></details><details><summary>json.dumps()</summary><ol type="A"><li>Python to text</li><li>text to Python</li><li>file to dict</li><li>nothing</li></ol><div class="ans">Answer: A) Python to text</div></details><details><summary>Python True in JSON is</summary><ol type="A"><li>True</li><li>true</li><li>1</li><li>&quot;true&quot;</li></ol><div class="ans">Answer: B) true</div></details></section><section id="s19"><h2>19. Class and Object</h2><p>A <b>class</b> is a blueprint. An <b>object</b> is a real thing made from it. This is <b>OOP</b> (Object Oriented Programming).</p><h3>Key Points</h3><ul><li><b>Attributes</b> = data of the object, <b>methods</b> = functions inside the class</li><li><code>__init__</code> runs automatically when the object is created (constructor)</li><li><code>self</code> means "this object" and is the first parameter of every method</li><li><b>Inheritance</b>: child class reuses the parent; <code>super()</code> calls the parent</li><li><b>Overriding</b>: child gives its own version of a parent method</li><li>Class name starts with a capital letter</li></ul><h3>Examples</h3><h4>Example 1: Simple class</h4><pre class="c">class Student:
+    pass
+
+s = Student()
+s.name = &quot;Amit&quot;
+print(s.name)</pre><div class="ol">Output</div><pre class="o">Amit</pre><h4>Example 2: __init__ and method</h4><pre class="c">class Product:
+    def __init__(self, name, price):
+        self.name = name
+        self.price = price
+
+    def show(self):
+        print(self.name, &quot;costs&quot;, self.price)
+
+Product(&quot;Pen&quot;, 10).show()</pre><div class="ol">Output</div><pre class="o">Pen costs 10</pre><h4>Example 3: Many objects</h4><pre class="c">class Item:
+    def __init__(self, name):
+        self.name = name
+
+a = Item(&quot;Pen&quot;)
+b = Item(&quot;Book&quot;)
+print(a.name, b.name)</pre><div class="ol">Output</div><pre class="o">Pen Book</pre><h4>Example 4: Inheritance</h4><pre class="c">class Person:
+    def hello(self):
+        print(&quot;Hello&quot;)
+
+class Student(Person):
+    pass
+
+Student().hello()</pre><div class="ol">Output</div><pre class="o">Hello</pre><h4>Example 5: Overriding with super</h4><pre class="c">class Product:
+    def show(self):
+        print(&quot;Product&quot;)
+
+class Gadget(Product):
+    def show(self):
+        super().show()
+        print(&quot;Warranty: 1 year&quot;)
+
+Gadget().show()</pre><div class="ol">Output</div><pre class="o">Product
+Warranty: 1 year</pre><div class="tip"><b>Remember:</b> One class can make <b>many</b> objects; each has its own data.</div><h3>Quiz (3 MCQs)</h3><details><summary>Constructor method</summary><ol type="A"><li>__start__</li><li>__init__</li><li>__new__obj</li><li>init</li></ol><div class="ans">Answer: B) __init__</div></details><details><summary>self means</summary><ol type="A"><li>the class</li><li>this object</li><li>the parent</li><li>the module</li></ol><div class="ans">Answer: B) this object</div></details><details><summary>super() calls the</summary><ol type="A"><li>child</li><li>parent</li><li>file</li><li>module</li></ol><div class="ans">Answer: B) parent</div></details></section><section id="s20"><h2>20. Advanced OOP (Encapsulation, Polymorphism)</h2><p>Beyond class and object: hide data, use one name for many forms, share code with several parents.</p><h3>Key Points</h3><ul><li><b>Encapsulation</b>: hide data. <code>__balance</code> (double underscore) is private</li><li>Use <b>getter / setter methods</b> to control access</li><li><b>Polymorphism</b>: same method name, different behaviour in each class</li><li><b>Multiple inheritance</b>: <code>class C(A, B)</code></li><li><code>@classmethod</code> gets <code>cls</code>, <code>@staticmethod</code> gets nothing extra</li><li><code>__str__</code> decides what <code>print(obj)</code> shows</li></ul><h3>Examples</h3><h4>Example 1: Encapsulation</h4><pre class="c">class Account:
+    def __init__(self, balance):
+        self.__balance = balance
+
+    def deposit(self, amt):
+        self.__balance += amt
+
+    def get_balance(self):
+        return self.__balance
+
+acc = Account(100)
+acc.deposit(50)
+print(acc.get_balance())
+try:
+    print(acc.__balance)
+except AttributeError:
+    print(&quot;Cannot access directly&quot;)</pre><div class="ol">Output</div><pre class="o">150
+Cannot access directly</pre><h4>Example 2: Polymorphism</h4><pre class="c">class Dog:
+    def speak(self):
+        print(&quot;Bhow&quot;)
+
+class Cat:
+    def speak(self):
+        print(&quot;Meow&quot;)
+
+for animal in [Dog(), Cat()]:
+    animal.speak()</pre><div class="ol">Output</div><pre class="o">Bhow
+Meow</pre><h4>Example 3: Multiple inheritance</h4><pre class="c">class Reader:
+    def read(self):
+        print(&quot;Reading&quot;)
+
+class Writer:
+    def write(self):
+        print(&quot;Writing&quot;)
+
+class Clerk(Reader, Writer):
+    pass
+
+c = Clerk()
+c.read()
+c.write()</pre><div class="ol">Output</div><pre class="o">Reading
+Writing</pre><h4>Example 4: classmethod and staticmethod</h4><pre class="c">class Shop:
+    name = &quot;Mega Mart&quot;
+
+    @classmethod
+    def show_name(cls):
+        print(cls.name)
+
+    @staticmethod
+    def gst(amount):
+        return amount * 18 / 100
+
+Shop.show_name()
+print(Shop.gst(500))</pre><div class="ol">Output</div><pre class="o">Mega Mart
+90.0</pre><h4>Example 5: __str__</h4><pre class="c">class Product:
+    def __init__(self, name, price):
+        self.name = name
+        self.price = price
+
+    def __str__(self):
+        return self.name + &quot; - Rs &quot; + str(self.price)
+
+print(Product(&quot;Pen&quot;, 10))</pre><div class="ol">Output</div><pre class="o">Pen - Rs 10</pre><div class="tip"><b>Remember:</b> Python private is a <b>convention</b> (name mangling), not real security.</div><h3>Quiz (3 MCQs)</h3><details><summary>Private variable starts with</summary><ol type="A"><li>_</li><li>__</li><li>#</li><li>$</li></ol><div class="ans">Answer: B) __</div></details><details><summary>Polymorphism means</summary><ol type="A"><li>one name, many forms</li><li>many files</li><li>hiding data</li><li>loops</li></ol><div class="ans">Answer: A) one name, many forms</div></details><details><summary>@staticmethod needs</summary><ol type="A"><li>self</li><li>cls</li><li>neither</li><li>both</li></ol><div class="ans">Answer: C) neither</div></details></section><section id="s21"><h2>21. Modules and Packages</h2><p>A <b>module</b> is one <code>.py</code> file. A <b>package</b> is a folder of modules with an <code>__init__.py</code> file.</p><h3>Key Points</h3><ul><li><code>import math</code> then use <code>math.sqrt()</code></li><li><code>from math import sqrt</code> then use <code>sqrt()</code> directly</li><li><code>import statistics as st</code> gives a short alias</li><li>Your own file <code>billing.py</code> is a module; import it by name</li><li>Package: folder <code>shop/</code> with <code>__init__.py</code> and <code>tools.py</code></li><li><code>pip install name</code> installs other people's packages</li></ul><h3>Examples</h3><h4>Example 1: import module</h4><pre class="c">import math
+print(math.pi)
+print(math.sqrt(16), math.ceil(4.2), math.floor(4.8))</pre><div class="ol">Output</div><pre class="o">3.141592653589793
+4.0 5 4</pre><h4>Example 2: from import</h4><pre class="c">from math import sqrt, pow
+print(sqrt(25), pow(2, 3))</pre><div class="ol">Output</div><pre class="o">5.0 8.0</pre><h4>Example 3: alias</h4><pre class="c">import statistics as st
+print(st.mean([10, 20, 30]), st.median([1, 5, 9]))</pre><div class="ol">Output</div><pre class="o">20 5</pre><h4>Example 4: Own module</h4><pre class="c"># billing.py has: def total(price, qty): return price * qty
+import billing
+print(billing.total(50, 3))</pre><div class="ol">Output</div><pre class="o">150</pre><h4>Example 5: Own package</h4><pre class="c"># shop/tools.py has: def gst(amount): return amount * 18 / 100
+from shop.tools import gst
+print(gst(500))</pre><div class="ol">Output</div><pre class="o">90.0</pre><div class="tip"><b>Remember:</b> The module file must be in the <b>same folder</b> (or on the Python path).</div><h3>Quiz (3 MCQs)</h3><details><summary>A package folder needs</summary><ol type="A"><li>main.py</li><li>__init__.py</li><li>setup.txt</li><li>pkg.py</li></ol><div class="ans">Answer: B) __init__.py</div></details><details><summary>import math as m creates</summary><ol type="A"><li>an alias</li><li>an error</li><li>a copy</li><li>a delete</li></ol><div class="ans">Answer: A) an alias</div></details><details><summary>pip install</summary><ol type="A"><li>installs a package</li><li>deletes</li><li>runs</li><li>compiles</li></ol><div class="ans">Answer: A) installs a package</div></details></section><section id="s22"><h2>22. datetime Module</h2><p>Work with <b>dates and times</b>: bills, due dates, age, reports.</p><h3>Key Points</h3><ul><li><code>date</code>, <code>time</code>, <code>datetime</code>, <code>timedelta</code> classes</li><li><code>datetime.now()</code> gives the current date and time</li><li><code>strftime()</code> date to text; <code>strptime()</code> text to date</li><li>Codes: <code>%d</code> day, <code>%m</code> month, <code>%Y</code> year, <code>%H:%M</code> time, <code>%A</code> day name, <code>%B</code> month name</li><li>Subtract two dates to get a <code>timedelta</code>; use <code>.days</code></li></ul><h3>Examples</h3><h4>Example 1: Create a date</h4><pre class="c">from datetime import date
+d = date(2026, 12, 11)
+print(d, d.year, d.month, d.day)</pre><div class="ol">Output</div><pre class="o">2026-12-11 2026 12 11</pre><h4>Example 2: strftime</h4><pre class="c">from datetime import datetime
+d = datetime(2026, 12, 11, 14, 30)
+print(d.strftime(&quot;%d-%m-%Y&quot;))
+print(d.strftime(&quot;%A, %I:%M %p&quot;))</pre><div class="ol">Output</div><pre class="o">11-12-2026
+Friday, 02:30 PM</pre><h4>Example 3: timedelta</h4><pre class="c">from datetime import date, timedelta
+d = date(2026, 12, 11)
+print(d + timedelta(days=30))
+print(d - timedelta(days=7))</pre><div class="ol">Output</div><pre class="o">2027-01-10
+2026-12-04</pre><h4>Example 4: Difference in days</h4><pre class="c">from datetime import date
+print((date(2026, 12, 31) - date(2026, 12, 11)).days)</pre><div class="ol">Output</div><pre class="o">20</pre><h4>Example 5: strptime</h4><pre class="c">from datetime import datetime
+d = datetime.strptime(&quot;25-12-2026&quot;, &quot;%d-%m-%Y&quot;)
+print(d.date(), d.strftime(&quot;%B&quot;))</pre><div class="ol">Output</div><pre class="o">2026-12-25 December</pre><div class="tip"><b>Remember:</b> Example dates are fixed so the output stays the same. Use <code>datetime.now()</code> for the real current time.</div><h3>Quiz (3 MCQs)</h3><details><summary>timedelta is used for</summary><ol type="A"><li>adding or subtracting days</li><li>printing</li><li>files</li><li>errors</li></ol><div class="ans">Answer: A) adding or subtracting days</div></details><details><summary>strftime(&quot;%d-%m-%Y&quot;) for 11 Dec 2026 gives</summary><ol type="A"><li>11-12-2026</li><li>2026-12-11</li><li>Dec 11</li><li>11/12</li></ol><div class="ans">Answer: A) 11-12-2026</div></details><details><summary>strptime converts</summary><ol type="A"><li>text to date</li><li>date to text</li><li>date to int</li><li>nothing</li></ol><div class="ans">Answer: A) text to date</div></details></section><section id="s23"><h2>23. Virtual Environment and pip</h2><p>A <b>virtual environment</b> is a separate Python folder for each project, so package versions do not clash. <b>pip</b> installs packages. These are <b>terminal commands</b>, not Python code.</p><h3>Key Points</h3><ul><li>Create one environment per project (Django, ML)</li><li>Activate it before <code>pip install</code>; the terminal shows <code>(venv)</code></li><li><code>requirements.txt</code> lists all packages of the project</li><li>Share the project without the <code>venv</code> folder; others run <code>pip install -r requirements.txt</code></li><li><code>deactivate</code> leaves the environment</li></ul><h3>Examples</h3><h4>Example 1: Create</h4><pre class="c">python -m venv venv</pre><h4>Example 2: Activate</h4><pre class="c">venv\Scripts\activate        # Windows
+source venv/bin/activate     # Linux / Mac</pre><h4>Example 3: Install packages</h4><pre class="c">pip install pandas
+pip install django==4.2</pre><h4>Example 4: List and save</h4><pre class="c">pip list
+pip freeze &gt; requirements.txt</pre><h4>Example 5: Reinstall, remove, leave</h4><pre class="c">pip install -r requirements.txt
+pip uninstall pandas
+deactivate</pre><div class="tip"><b>Remember:</b> If <code>(venv)</code> is not visible, packages go to the global Python. Activate again.</div><h3>Quiz (3 MCQs)</h3><details><summary>venv is</summary><ol type="A"><li>an isolated environment</li><li>an editor</li><li>a library</li><li>a file</li></ol><div class="ans">Answer: A) an isolated environment</div></details><details><summary>Save package list with</summary><ol type="A"><li>pip save</li><li>pip freeze &gt; requirements.txt</li><li>pip list only</li><li>pip zip</li></ol><div class="ans">Answer: B) pip freeze &gt; requirements.txt</div></details><details><summary>Leave the environment with</summary><ol type="A"><li>exit</li><li>deactivate</li><li>stop</li><li>quit</li></ol><div class="ans">Answer: B) deactivate</div></details></section><section id="s24"><h2>24. Regular Expressions (re)</h2><p>A <b>regex</b> is a pattern to search, check or change text (mobile number, email, order id).</p><h3>Key Points</h3><ul><li><code>\d</code> digit, <code>\w</code> letter or digit, <code>\s</code> space</li><li><code>+</code> one or more, <code>*</code> zero or more, <code>{10}</code> exactly 10</li><li><code>[6-9]</code> one character from a range, <code>( )</code> group</li><li><code>search</code> first match anywhere, <code>match</code> at start, <code>fullmatch</code> whole text</li><li><code>findall</code> all matches, <code>sub</code> replace, <code>split</code> split</li><li>Use raw strings: <code>r"\d+"</code></li></ul><h3>Examples</h3><h4>Example 1: search</h4><pre class="c">import re
+m = re.search(r&quot;\d+&quot;, &quot;Order 245 placed&quot;)
+print(m.group())</pre><div class="ol">Output</div><pre class="o">245</pre><h4>Example 2: findall</h4><pre class="c">import re
+print(re.findall(r&quot;\d+&quot;, &quot;Pen 10, Book 50, Bag 200&quot;))</pre><div class="ol">Output</div><pre class="o">[&#x27;10&#x27;, &#x27;50&#x27;, &#x27;200&#x27;]</pre><h4>Example 3: sub</h4><pre class="c">import re
+print(re.sub(r&quot;\s+&quot;, &quot; &quot;, &quot;a   b    c&quot;))</pre><div class="ol">Output</div><pre class="o">a b c</pre><h4>Example 4: Groups</h4><pre class="c">import re
+m = re.match(r&quot;(\w+)@(\w+)\.com&quot;, &quot;amit@mail.com&quot;)
+print(m.group(1), m.group(2))</pre><div class="ol">Output</div><pre class="o">amit mail</pre><h4>Example 5: Validate mobile number</h4><pre class="c">import re
+print(bool(re.fullmatch(r&quot;[6-9]\d{9}&quot;, &quot;9876543210&quot;)))
+print(bool(re.fullmatch(r&quot;[6-9]\d{9}&quot;, &quot;12345&quot;)))</pre><div class="ol">Output</div><pre class="o">True
+False</pre><div class="tip"><b>Remember:</b> <code>search()</code> returns <code>None</code> if nothing matches. Check before <code>.group()</code>.</div><h3>Quiz (3 MCQs)</h3><details><summary>\d matches a</summary><ol type="A"><li>digit</li><li>letter</li><li>space</li><li>symbol</li></ol><div class="ans">Answer: A) digit</div></details><details><summary>re.findall returns</summary><ol type="A"><li>list of matches</li><li>first match only</li><li>bool</li><li>dict</li></ol><div class="ans">Answer: A) list of matches</div></details><details><summary>re.sub does</summary><ol type="A"><li>replace</li><li>split</li><li>search</li><li>count</li></ol><div class="ans">Answer: A) replace</div></details></section><section id="s25"><h2>25. Common Mistakes and Fixes</h2><div class="tw"><table><tr><th>Mistake</th><th>Error</th><th>Fix</th></tr><tr><td>Missing colon after if / for / def</td><td>SyntaxError</td><td>Add <code>:</code> at the end of the line</td></tr><tr><td>Wrong indentation</td><td>IndentationError</td><td>Use 4 spaces for every block</td></tr><tr><td><code>"10" + 5</code></td><td>TypeError</td><td>Convert with <code>int("10")</code></td></tr><tr><td><code>if x = 5:</code></td><td>SyntaxError</td><td>Use <code>==</code> to compare</td></tr><tr><td><code>items[10]</code> on a short list</td><td>IndexError</td><td>Check <code>len(items)</code> first</td></tr><tr><td><code>d["missing"]</code></td><td>KeyError</td><td>Use <code>d.get("missing")</code></td></tr><tr><td>Forgetting <code>self</code> in a method</td><td>TypeError</td><td>First parameter must be <code>self</code></td></tr><tr><td>Changing a tuple or string</td><td>TypeError</td><td>Create a new one instead</td></tr><tr><td>Opening a missing file</td><td>FileNotFoundError</td><td>Check the name or use try / except</td></tr><tr><td><code>while</code> without changing the variable</td><td>Infinite loop</td><td>Update the variable inside the loop</td></tr></table></div></section><section id="s26"><h2>26. Business Assignments (10)</h2><h3>Assignment 1: Bill with GST</h3><p>A shop sells 4 notebooks at Rs 250. Print the final bill with 18% GST.</p><details><summary>Show solution</summary><pre class="c">price = 250
+qty = 4
+total = price * qty
+print(&quot;Total:&quot;, total, &quot;GST:&quot;, total * 18 / 100)
+print(&quot;Final bill:&quot;, total * 1.18)</pre><div class="ol">Output</div><pre class="o">Total: 1000 GST: 180.0
+Final bill: 1180.0</pre></details><h3>Assignment 2: Discount</h3><p>If the bill is 1000 or more, give 10% discount, else none. Bill is 1500.</p><details><summary>Show solution</summary><pre class="c">bill = 1500
+if bill &gt;= 1000:
+    bill = bill - bill * 10 / 100
+print(&quot;Pay:&quot;, bill)</pre><div class="ol">Output</div><pre class="o">Pay: 1350.0</pre></details><h3>Assignment 3: Electricity bill</h3><p>First 100 units cost Rs 5 each, the rest Rs 7 each. Customer used 150 units.</p><details><summary>Show solution</summary><pre class="c">units = 150
+if units &lt;= 100:
+    bill = units * 5
+else:
+    bill = 100 * 5 + (units - 100) * 7
+print(&quot;Bill:&quot;, bill)</pre><div class="ol">Output</div><pre class="o">Bill: 850</pre></details><h3>Assignment 4: Weekly sales</h3><p>Sales of 7 days are given. Print the total and the average.</p><details><summary>Show solution</summary><pre class="c">sales = [1200, 900, 1500, 800, 1100, 2000, 1700]
+print(&quot;Total:&quot;, sum(sales))
+print(&quot;Average:&quot;, round(sum(sales) / len(sales), 2))</pre><div class="ol">Output</div><pre class="o">Total: 9200
+Average: 1314.29</pre></details><h3>Assignment 5: Best and worst day</h3><p>From the same sales list, find the highest and the lowest sale and the day number of the highest.</p><details><summary>Show solution</summary><pre class="c">sales = [1200, 900, 1500, 800, 1100, 2000, 1700]
+print(max(sales), min(sales))
+print(&quot;Best day:&quot;, sales.index(max(sales)) + 1)</pre><div class="ol">Output</div><pre class="o">2000 800
+Best day: 6</pre></details><h3>Assignment 6: Low stock alert</h3><p>Print products whose stock is below 10.</p><details><summary>Show solution</summary><pre class="c">stock = {&quot;Pen&quot;: 25, &quot;Book&quot;: 4, &quot;Bag&quot;: 9, &quot;Ink&quot;: 40}
+for name, qty in stock.items():
+    if qty &lt; 10:
+        print(name, &quot;is low:&quot;, qty)</pre><div class="ol">Output</div><pre class="o">Book is low: 4
+Bag is low: 9</pre></details><h3>Assignment 7: Salary function</h3><p>Basic salary is given. HRA is 20% and DA is 10% by default. Return the gross salary.</p><details><summary>Show solution</summary><pre class="c">def gross(basic, hra=20, da=10):
+    return basic + basic * hra / 100 + basic * da / 100
+
+print(gross(30000))
+print(gross(30000, hra=10))</pre><div class="ol">Output</div><pre class="o">39000.0
+36000.0</pre></details><h3>Assignment 8: Customer name and email</h3><p>Make the name neat and create the username from the email.</p><details><summary>Show solution</summary><pre class="c">name = &quot;  amit patil &quot;
+email = &quot;amit.patil@mail.com&quot;
+print(name.strip().title())
+print(email.split(&quot;@&quot;)[0])</pre><div class="ol">Output</div><pre class="o">Amit Patil
+amit.patil</pre></details><h3>Assignment 9: Save sales in a file</h3><p>Write 3 sales in a file, read them back and print the total.</p><details><summary>Show solution</summary><pre class="c">with open(&quot;sales.txt&quot;, &quot;w&quot;) as f:
+    for s in [100, 250, 75]:
+        f.write(str(s) + &quot;\n&quot;)
+with open(&quot;sales.txt&quot;) as f:
+    print(sum(int(line) for line in f))</pre><div class="ol">Output</div><pre class="o">425</pre></details><h3>Assignment 10: Bank account</h3><p>Make an Account class with withdraw. Show a message if the balance is not enough.</p><details><summary>Show solution</summary><pre class="c">class Account:
+    def __init__(self, balance):
+        self.balance = balance
+
+    def withdraw(self, amt):
+        if amt &gt; self.balance:
+            print(&quot;Insufficient balance&quot;)
+        else:
+            self.balance -= amt
+            print(&quot;Balance:&quot;, self.balance)
+
+a = Account(500)
+a.withdraw(200)
+a.withdraw(900)</pre><div class="ol">Output</div><pre class="o">Balance: 300
+Insufficient balance</pre></details></section><section id="s27"><h2>27. Mini Project: Billing Program</h2><p>A small billing program that uses <b>dictionary, list, tuple, loop, function, file handling and JSON</b> together.</p><pre class="c">import json
+
+products = {&quot;Pen&quot;: 10, &quot;Book&quot;: 50, &quot;Bag&quot;: 400}
+cart = [(&quot;Pen&quot;, 3), (&quot;Book&quot;, 2)]
+
+def make_bill(cart):
+    total = 0
+    lines = []
+    for name, qty in cart:
+        amount = products[name] * qty
+        lines.append({&quot;item&quot;: name, &quot;qty&quot;: qty, &quot;amount&quot;: amount})
+        total += amount
+    gst = total * 18 / 100
+    return {&quot;items&quot;: lines, &quot;total&quot;: total, &quot;gst&quot;: gst, &quot;grand_total&quot;: total + gst}
+
+bill = make_bill(cart)
+with open(&quot;bill.json&quot;, &quot;w&quot;) as f:
+    json.dump(bill, f, indent=2)
+
+with open(&quot;bill.json&quot;) as f:
+    saved = json.load(f)
+for l in saved[&quot;items&quot;]:
+    print(l[&quot;item&quot;], &quot;x&quot;, l[&quot;qty&quot;], &quot;=&quot;, l[&quot;amount&quot;])
+print(&quot;Total:&quot;, saved[&quot;total&quot;], &quot;GST:&quot;, saved[&quot;gst&quot;], &quot;Grand:&quot;, saved[&quot;grand_total&quot;])</pre><div class="ol">Output</div><pre class="o">Pen x 3 = 30
+Book x 2 = 100
+Total: 130 GST: 23.4 Grand: 153.4</pre><div class="tip"><b>Try yourself:</b> add a discount if the total is above 500, and add input() to take the cart from the user.</div></section><section id="s28"><h2>28. Cheat Sheet (Quick Revision)</h2><div class="tw"><table><tr><th>Topic</th><th>Quick syntax</th></tr><tr><td><b>Variable / type</b></td><td><code>x = 5</code>, <code>type(x)</code>, <code>int() float() str()</code></td></tr><tr><td><b>Output / input</b></td><td><code>print(f"{x}")</code>, <code>input("Enter: ")</code></td></tr><tr><td><b>Decision</b></td><td><code>if / elif / else</code></td></tr><tr><td><b>Loop</b></td><td><code>for i in range(n)</code>, <code>while cond</code>, <code>break</code>, <code>continue</code></td></tr><tr><td><b>List</b></td><td><code>[ ]</code> <code>append remove pop sort</code></td></tr><tr><td><b>Tuple / Set / Dict</b></td><td><code>( )</code> fixed, <code>{ }</code> unique, <code>{k: v}</code> pairs</td></tr><tr><td><b>Function</b></td><td><code>def f(a, b=1): return a</code>, <code>lambda x: x*2</code></td></tr><tr><td><b>Error</b></td><td><code>try / except / else / finally</code>, <code>raise</code></td></tr><tr><td><b>File</b></td><td><code>with open(name, "r|w|a") as f:</code></td></tr><tr><td><b>Class</b></td><td><code>class A:</code>, <code>__init__(self)</code>, <code>super()</code></td></tr><tr><td><b>Import</b></td><td><code>import m</code>, <code>from m import x</code></td></tr><tr><td><b>Package install</b></td><td><code>pip install name</code></td></tr></table></div></section><section id="s29"><h2>29. Practice Questions</h2><details><summary>1) Difference between list and tuple?</summary><div class="ans">List is changeable, tuple is not.</div></details><details><summary>2) What does <code>input()</code> return?</summary><div class="ans">Always a string. Convert with int() or float().</div></details><details><summary>3) <code>17 // 5</code> and <code>17 % 5</code>?</summary><div class="ans">3 and 2.</div></details><details><summary>4) What does <code>range(1, 4)</code> give?</summary><div class="ans">1, 2, 3.</div></details><details><summary>5) Difference between <code>break</code> and <code>continue</code>?</summary><div class="ans">break stops the loop; continue skips the current round.</div></details><details><summary>6) How does a set differ from a list?</summary><div class="ans">A set has unique values and no order.</div></details><details><summary>7) Why use <code>.get()</code> on a dictionary?</summary><div class="ans">It returns a default instead of KeyError.</div></details><details><summary>8) <code>remove()</code> vs <code>pop()</code>?</summary><div class="ans">remove deletes by value; pop deletes by index and returns it.</div></details><details><summary>9) <code>return</code> vs <code>print</code>?</summary><div class="ans">return gives the value back to the caller; print only shows it.</div></details><details><summary>10) What are <code>*args</code> and <code>**kwargs</code>?</summary><div class="ans">Any number of positional values and any number of key=value pairs.</div></details><details><summary>11) When does <code>finally</code> run?</summary><div class="ans">Always, error or not.</div></details><details><summary>12) Why use <code>with open()</code>?</summary><div class="ans">It closes the file automatically, even if an error happens.</div></details><details><summary>13) Difference between "w" and "a" mode?</summary><div class="ans">w erases old content; a adds at the end.</div></details><details><summary>14) What is <code>self</code>?</summary><div class="ans">The current object; first parameter of every method.</div></details><details><summary>15) Module vs package?</summary><div class="ans">Module is one .py file; package is a folder of modules with __init__.py.</div></details></section></main>
+<script>document.getElementById('th').onclick=function(){var r=document.documentElement,d=getComputedStyle(r).getPropertyValue('--bg').trim()==='#0b1220';r.setAttribute('data-theme',d?'light':'dark')};</script>
+</body>
+</html>
